@@ -36,69 +36,11 @@ Ref: https://keepachangelog.com/en/1.0.0/
 
 # Changelog
 
-## Unreleased Provenance
-
-- nothing
-
----
-
-## [v0.53.8-pio-2](https://github.com/provenance-io/cosmos-sdk/releases/tag/v0.53.8-pio-2) - 2026-09-11
+## Unreleased
 
 ### Bug Fixes
 
-* [#636](https://github.com/provenance-io/cosmos-sdk/pull/636) Fix feegrant revoke to correctly delete the queue entry.
-
----
-
-## [v0.53.8-pio-1](https://github.com/provenance-io/cosmos-sdk/releases/tag/v0.53.8-pio-1) - 2026-07-27
-
-### Improvements
-
-* [#635](https://github.com/provenance-io/cosmos-sdk/pull/635) Bring in upstream changes up to v0.53.8.
-
----
-
-## [v0.53.5-pio-2](https://github.com/provenance-io/cosmos-sdk/releases/tag/v0.53.5-pio-2) - 2026-01-28
-
-### Features
-
-* [#633](https://github.com/provenance-io/cosmos-sdk/pull/633) Provenance: Add the --expedite flag to gov prop commands.
-
-### Full Commit History
-
-* https://github.com/provenance-io/cosmos-sdk/compare/v0.53.5-pio-1..v0.53.5-pio-2
-* https://github.com/provenance-io/cosmos-sdk/compare/v0.53.5..v0.53.5-pio-2
-
----
-
-## [v0.53.5-pio-1](https://github.com/provenance-io/cosmos-sdk/releases/tag/v0.53.5-pio-1) - 2026-01-16
-
-### Features
-
-* [#621](https://github.com/provenance-io/cosmos-sdk/pull/621) Provenance: Create the ReadPageRequestWithPageKeyDecoded helper from v0.50.x to v0.53.x (original PR #597).
-* [#624](https://github.com/provenance-io/cosmos-sdk/pull/624) Provenance: Include the binary version in the status command output from v0.50.x to v0.53.x (original PR #596).
-* [#626](https://github.com/provenance-io/cosmos-sdk/pull/626) Provenance: Propagate the event history into the end blocker from v0.50.x to v0.53.x (original PR #601).
-* [#627](https://github.com/provenance-io/cosmos-sdk/pull/627), [#630](https://github.com/provenance-io/cosmos-sdk/pull/630) Provenance: Create the CountAuthorization (original PRs #599, #609).
-* [#629](https://github.com/provenance-io/cosmos-sdk/pull/629) Provenance: Create the InputOutputCoinsProv function that's similar to InputOutputCoins but allows many inputs with a single output (as well as 1-1 and 1-many still) (original PR #594).
-* [#631](https://github.com/provenance-io/cosmos-sdk/pull/631) Provenance: Add functionality to update denom metadata via gov proposal (original PRs #602, #603).
-* [#628](https://github.com/provenance-io/cosmos-sdk/pull/628) Provenance: Add ability to inject a locked coins function into the bank module (original PR #595).
-
-### Improvements
-
-* (x/bank) [#622](https://github.com/provenance-io/cosmos-sdk/pull/622) Improve GetAllBalances and GetAccountsBalances optimization from v0.50.x to v0.53.x (original PR #616).
-* [#625](https://github.com/provenance-io/cosmos-sdk/pull/625) Provenance: Use a new IMsgServiceRouter interface instead of a concrete one (original PRs #593, #607, #618).
-* [#625](https://github.com/provenance-io/cosmos-sdk/pull/625) Provenance: Create baseapp.SimulateProv that is the same as Simulate, but also returns a context (original PRs #593, #607, #618).
-* [#628](https://github.com/provenance-io/cosmos-sdk/pull/628) Provenance: Create SimulateFromSeedProv which is the same as SimulateFromSeed but also returns the simulation's end block time which is needed for some sims tests (original PR #595).
-
-### Bug Fixes
-
-* [#624](https://github.com/provenance-io/cosmos-sdk/pull/624) Provenance: Fix the prune command to properly load configuration files from v0.50.x to v0.53.x (original PR #596).
-
-### Full Commit History
-
-* https://github.com/provenance-io/cosmos-sdk/compare/v0.53.5..v0.53.5-pio-1
-
----
+* (x/auth) [GHSA-m5cv-cwvp-25hg](https://github.com/cosmos/cosmos-sdk/security/advisories/GHSA-m5cv-cwvp-25hg) Reject transactions during `CheckTx` and `ReCheckTx` whose `timeout_height` or `timeout_timestamp` equals the last committed block height or time, preventing expired transactions from filling subsequent blocks without paying fees.
 
 ## [v0.53.8](https://github.com/cosmos/cosmos-sdk/releases/tag/v0.53.8) - 2026-07-27
 
