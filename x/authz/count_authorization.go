@@ -28,7 +28,7 @@ func (a CountAuthorization) MsgTypeURL() string {
 // Accept implements Authorization.Accept.
 func (a CountAuthorization) Accept(_ context.Context, _ sdk.Msg) (AcceptResponse, error) {
 	if a.AllowedAuthorizations <= 0 {
-		return AcceptResponse{}, sdkerrors.ErrUnauthorized.Wrapf(errMsgGt0)
+		return AcceptResponse{}, sdkerrors.ErrUnauthorized.Wrap(errMsgGt0)
 	}
 
 	resp := AcceptResponse{Accept: true}
@@ -44,7 +44,7 @@ func (a CountAuthorization) Accept(_ context.Context, _ sdk.Msg) (AcceptResponse
 // ValidateBasic implements Authorization.ValidateBasic.
 func (a CountAuthorization) ValidateBasic() error {
 	if a.AllowedAuthorizations <= 0 {
-		return sdkerrors.ErrInvalidRequest.Wrapf(errMsgGt0)
+		return sdkerrors.ErrInvalidRequest.Wrap(errMsgGt0)
 	}
 	return nil
 }

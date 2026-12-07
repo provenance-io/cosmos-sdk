@@ -42,6 +42,15 @@ Ref: https://keepachangelog.com/en/1.0.0/
 
 ---
 
+## [v0.53.9-pio-1](https://github.com/provenance-io/cosmos-sdk/releases/tag/v0.53.9-pio-1) - 2026-12-07
+
+### Improvements
+
+* [#638](https://github.com/provenance-io/cosmos-sdk/pull/638) Do the send restrictions first in SendCoins and InputOutputCoins.
+* [#639](https://github.com/provenance-io/cosmos-sdk/pull/639) Bring in upstream changes up to v0.53.9.
+
+---
+
 ## [v0.53.8-pio-2](https://github.com/provenance-io/cosmos-sdk/releases/tag/v0.53.8-pio-2) - 2026-09-11
 
 ### Bug Fixes
@@ -99,6 +108,12 @@ Ref: https://keepachangelog.com/en/1.0.0/
 * https://github.com/provenance-io/cosmos-sdk/compare/v0.53.5..v0.53.5-pio-1
 
 ---
+
+## [v0.53.9](https://github.com/cosmos/cosmos-sdk/releases/tag/v0.53.9) - 2026-12-05
+
+### Bug Fixes
+
+* (x/auth) [GHSA-m5cv-cwvp-25hg](https://github.com/cosmos/cosmos-sdk/security/advisories/GHSA-m5cv-cwvp-25hg) Reject transactions during `CheckTx` and `ReCheckTx` whose `timeout_height` or `timeout_timestamp` equals the last committed block height or time, preventing expired transactions from filling subsequent blocks without paying fees.
 
 ## [v0.53.8](https://github.com/cosmos/cosmos-sdk/releases/tag/v0.53.8) - 2026-07-27
 
