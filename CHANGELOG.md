@@ -46,6 +46,7 @@ Ref: https://keepachangelog.com/en/1.0.0/
 
 ### Improvements
 
+* [#638](https://github.com/provenance-io/cosmos-sdk/pull/638) Do the send restrictions first in SendCoins and InputOutputCoins.
 * [#639](https://github.com/provenance-io/cosmos-sdk/pull/639) Bring in upstream changes up to v0.53.9.
 
 ---
