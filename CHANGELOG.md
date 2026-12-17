@@ -40,7 +40,7 @@ Ref: https://keepachangelog.com/en/1.0.0/
 
 ### Features
 
-* [#NNN](https://github.com/provenance-io/cosmos-sdk/pull/NNN) Provenance: Create the ReadPageRequestWithPageKeyDecoded helper from v0.50.x to v0.53.x (original PR #597).
+* [#642](https://github.com/provenance-io/cosmos-sdk/pull/642) Provenance: Create the ReadPageRequestWithPageKeyDecoded helper from v0.50.x to v0.53.x (original PR #597).
 
 ---
 
