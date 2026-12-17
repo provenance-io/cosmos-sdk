@@ -38,7 +38,13 @@ Ref: https://keepachangelog.com/en/1.0.0/
 
 ## UNRELEASED Provenance
 
-- nothing
+### Features
+
+* [#NNN](https://github.com/provenance-io/cosmos-sdk/pull/NNN) Provenance: Include the binary version in the status command output from v0.50.x to v0.53.x (original PR #596).
+
+### Bug Fixes
+
+* [#NNN](https://github.com/provenance-io/cosmos-sdk/pull/NNN) Provenance: Fix the prune command to properly load configuration files from v0.50.x to v0.53.x (original PR #596).
 
 ---
 
