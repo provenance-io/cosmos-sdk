@@ -38,7 +38,9 @@ Ref: https://keepachangelog.com/en/1.0.0/
 
 ## UNRELEASED Provenance
 
-- nothing
+### Features
+
+* [#NNN](https://github.com/provenance-io/cosmos-sdk/pull/NNN) Provenance: Add the --expedite flag to gov prop commands (original PR #633).
 
 ---
 
